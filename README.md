@@ -1,202 +1,86 @@
-# EquiFlow - Plataforma Integral de Gestión de Equipos Académicos
+# EquiFlow
 
-## Descripción
+<div align="center">
 
-EquiFlow es una plataforma profesional e interactiva diseñada para presentar de manera ejecutiva un proyecto integral de gestión y fortalecimiento de equipos académicos en contextos universitarios.
+### Gestión y fortalecimiento de equipos académicos
 
-Este sitio web es una **presentación ejecutiva interactiva** del proyecto académico que combina:
+Una propuesta que combina herramientas de organización con acciones para mejorar la comunicación, la coordinación y el trabajo colaborativo en equipos universitarios.
 
-- **Intervención Técnica**: Gestión de roles, tareas, tiempos y reportes
-- **Intervención Humana**: Comunicación asertiva, trabajo en equipo, liderazgo colaborativo
+[**Explorar presentación interactiva**](https://luisrendcn.github.io/equiflow/)
 
-## Características
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https%3A%2F%2Fluisrendcn.github.io%2Fequiflow%2F" alt="Código QR para abrir EquiFlow" width="150">
 
-✨ **Diseño Moderno y Profesional**
-- Interfaz limpia y tecnológica
-- Paleta visual: Azul Eléctrico (#007BFF), Negro, Blanco, Grises suaves
-- Tipografía: Inter y Poppins
+</div>
 
-🎯 **Navegación Interactiva**
-- Menú de navegación fijo con 11 secciones
-- No depende únicamente del scroll vertical
-- Transiciones animadas suaves entre secciones
-- Respuesta visual en tiempo real
+## Sobre el proyecto
 
-🎨 **Animaciones Modernas**
-- Fade-in y slide transitions
-- Reveal animations progresivas
-- Tarjetas expandibles
-- Acordeones interactivos
-- Efectos hover elegantes
-- Glassmorphism ligero
+EquiFlow nació en el curso **Formulación de Proyectos de Software**, donde trabajamos las etapas iniciales de un proyecto: comprender una necesidad, analizar su contexto, formular el problema y estructurar una propuesta de solución. Después del curso, continué desarrollándolo por cuenta propia hasta convertirlo en una presentación web interactiva que reúne los análisis y componentes de la propuesta.
 
-📱 **Diseño Completamente Responsivo**
-- Adaptación perfecta a escritorio, tablet y móvil
-- Menú hamburguesa en dispositivos pequeños
-- Interfaz táctil optimizada
+El proyecto está enfocado en los equipos académicos universitarios y en las dificultades que aparecen cuando faltan acuerdos claros, coordinación, comunicación y seguimiento del trabajo.
 
-## Estructura del Sitio
+## Problema que aborda
 
-1. **Hero Section / Portada** - Presentación inicial del proyecto
-2. **Introducción** - Contexto y validación del problema
-3. **Declaración del Problema** - Tarjetas expandibles con puntos críticos
-4. **Solución Propuesta** - Tabs interactivos (Técnica y Humana)
-5. **Matriz DOFA** - Visualización en 4 cuadrantes
-6. **Análisis PESTEL** - 6 tarjetas animadas
-7. **Modelo Canvas** - Diagrama interactivo de 9 bloques
-8. **Inversión de $20.000.000** - Tabla y visualización de distribución
-9. **Riesgos y Mitigación** - Acordeón interactivo
-10. **Plan de Trabajo** - Timeline de 6 meses
-11. **Conclusiones** - Resumen visual del proyecto
+La falta de interacción y coordinación puede afectar tanto el cumplimiento de las actividades académicas como el bienestar de quienes integran un equipo. Las tareas, responsabilidades y tiempos suelen dispersarse, mientras que los problemas de comunicación y liderazgo dificultan el trabajo conjunto.
+
+EquiFlow plantea una forma integral de atender esta situación: apoyar la organización del equipo y, al mismo tiempo, fortalecer sus dinámicas humanas.
+
+## Propuesta
+
+La propuesta reúne dos frentes que se complementan:
+
+- **Organización del trabajo:** roles, tareas, tiempos y reportes para dar mayor claridad al avance del equipo.
+- **Fortalecimiento humano:** comunicación asertiva, colaboración y liderazgo compartido para mejorar la forma de trabajar juntos.
+
+## Recorrido de la presentación
+
+La web presenta el proyecto en once secciones:
+
+1. Introducción y contexto
+2. Problema identificado
+3. Solución propuesta
+4. Análisis DOFA
+5. Análisis PESTEL
+6. Modelo Canvas
+7. Inversión estimada
+8. Riesgos y estrategias de mitigación
+9. Plan de trabajo de seis meses
+10. Conclusiones
+
+La navegación incluye paneles expandibles, pestañas, acordeones y una línea de tiempo interactiva, con diseño adaptable a escritorio y móvil.
 
 ## Tecnologías
 
-- **HTML5** - Estructura semántica
-- **CSS3** - Estilos modernos con animaciones y gradientes
-- **JavaScript Vanilla** - Interactividad sin dependencias externas
-- **Font Awesome** - Iconografía minimalista
-- **Google Fonts** - Tipografía profesional
+- **HTML5** para la estructura de la presentación.
+- **CSS3** para el diseño adaptable, las transiciones y las animaciones.
+- **JavaScript** para la navegación y los elementos interactivos.
+- **Font Awesome** para los íconos.
+- **Google Fonts** para las tipografías Inter y Poppins.
 
-## Contenido
+## Ejecutar localmente
 
-Todo el contenido de la página se extrae **exclusivamente** del documento académico "RFP Final.docx.pdf":
+No requiere instalar dependencias. Desde la carpeta raíz del repositorio, inicia un servidor estático:
 
-- Autores: Juan Camilo Ossa Gutiérrez, Luis Fernando Rendón López
-- Institución: Universidad Católica Luis Amigó
-- Facultad: Ingeniería
-- Línea de investigación: Rendimiento de equipos de trabajo
-- Ubicación: Medellín, Colombia
-- Año: 2026
-
-## Características de Interacción
-
-### Navegación
-- 11 botones de navegación con estado activo visible
-- Cada botón lleva a su sección correspondiente
-- Microanimaciones hover elegantes
-- Resaltado de sección activa
-
-### Tarjetas Expandibles
-- Click para expandir/contraer
-- Transiciones suaves
-- Solo una tarjeta expandida a la vez
-
-### Tabs Interactivos
-- Toggle entre Intervención Técnica y Humana
-- Cambio suave de contenido
-
-### Acordeones
-- Cada riesgo expandible con información detallada
-- Origen y estrategia de mitigación visible
-
-### Timeline
-- Visualización de 6 meses
-- Indicadores visuales progresivos
-- Información detallada de cada mes
-
-## Responsividad
-
-La página está optimizada para:
-
-- **Escritorio** (1200px+): Diseño completo con menú horizontal
-- **Tablet** (768px-1199px): Adaptación flexible con ajustes
-- **Móvil** (<768px): Menú hamburguesa, una columna
-
-## Instalación y Uso
-
-### Opción 1: Uso Local
-1. Descargar o clonar el repositorio
-2. Abrir `index.html` en un navegador web
-3. No requiere servidor backend
-
-### Opción 2: Servidor Web
 ```bash
-# Usando Python
 python -m http.server 8000
-
-# Usando Node.js (con http-server)
-npx http-server
 ```
 
-Luego acceder a `http://localhost:8000`
+Luego abre [http://localhost:8000](http://localhost:8000) en el navegador.
 
-## Estructura de Archivos
+## Archivos principales
 
 ```
-equiflow/
-├── web/
-│   ├── index.html      # Página principal
-│   ├── styles.css      # Estilos y animaciones
-│   ├── script.js       # Interactividad
-│   └── README.md       # Este archivo
+index.html      Estructura y contenido de la presentación
+styles.css      Estilos y adaptación a distintos tamaños de pantalla
+script.js       Navegación y componentes interactivos
+DEPLOYMENT.md   Notas para publicar el sitio
 ```
 
-## Navegación por Teclado
+## Contexto académico
 
-- **Alt + 1 a 9**: Saltar a secciones numéricas
-- **ESC**: Cerrar menú móvil
-- **Tab**: Navegar entre elementos interactivos
+Proyecto formulado en la asignatura **Formulación de Proyectos de Software** de la Universidad Católica Luis Amigó, Medellín, Colombia.
 
-## Accessibilidad
-
-- Roles ARIA apropiados
-- Soporte para `prefers-reduced-motion`
-- Navegación por teclado completa
-- Contraste de colores accesible
-
-## Rendimiento
-
-- Cero dependencias externas (solo Google Fonts para tipografía)
-- JavaScript optimizado sin frameworks
-- CSS minificado y eficiente
-- Animaciones GPU-aceleradas
-- Lazy loading ready
-
-## Compatibilidad
-
-- Chrome/Edge 90+
-- Firefox 88+
-- Safari 14+
-- Dispositivos móviles modernos
-
-## Autor
-
-**Proyecto de Investigación**: EquiFlow
-
-- Juan Camilo Ossa Gutiérrez
-- Luis Fernando Rendón López
-
-Universidad Católica Luis Amigó | Facultad de Ingeniería | Medellín, Colombia | 2026
-
-## Licencia
-
-Proyecto académico. Derechos reservados 2026.
-
-## Restricciones de Contenido
-
-✅ Todo el contenido es 100% del documento original
-❌ Sin contenido inventado
-❌ Sin estadísticas ficticias
-❌ Sin testimonios ficticios
-❌ Sin gráficos con datos inexistentes
-❌ Sin modificación de cifras
-
-## Notas de Desarrollo
-
-- **Sin Backend**: La página es estática y no requiere servidor backend
-- **SPA Simulada**: Simula un Single Page Application con navegación interactiva
-- **Extensible**: Fácil de agregar más secciones o funcionalidades
-- **Mantenible**: Código bien estructurado y documentado
-
-## Próximas Mejoras Opcionales
-
-- Integración con analytics
-- Modo oscuro
-- Exportación a PDF
-- Integración con plataformas de presentación
-- Idioma múltiple
+**Autores:** Juan Camilo Ossa Gutiérrez y Luis Fernando Rendón López.
 
 ---
 
-**Última actualización**: Mayo 2026
-**Estado**: Producción ✓
+[Repositorio de EquiFlow](https://github.com/luisrendcn/equiflow) · [Abrir presentación](https://luisrendcn.github.io/equiflow/)
